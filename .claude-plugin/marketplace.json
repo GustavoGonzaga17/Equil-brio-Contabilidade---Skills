@@ -1,0 +1,16 @@
+{
+  "name": "equilibrio-contabilidade",
+  "owner": {
+    "name": "Equilíbrio Contabilidade"
+  },
+  "metadata": {
+    "description": "Skills e plugins da Equilíbrio Contabilidade"
+  },
+  "plugins": [
+    {
+      "name": "slides-equilibrio",
+      "source": "./plugins/slides-equilibrio",
+      "description": "Cria slides no padrão visual da Equilíbrio Contabilidade a partir de texto, planilha ou PDF do usuário, entregues como artefato Slides do Claude."
+    }
+  ]
+}
